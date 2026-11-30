@@ -52,7 +52,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T10:43:29.294Z  
+**Submitted:** 2026-11-30T10:46:05.839Z  
 
 ```c_cpp
 // #include <bits/stdc++.h>
@@ -76,31 +76,51 @@ Output
 // }
 
 
-#include <bits/stdc++.h>
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main() {
+//     int t, n, x, k;
+//     cin >> t;
+
+//     for(int i = 0; i < t; i++) {
+//         cin >> n >> x >> k;
+
+//         int b = 0;
+
+//         for(int j = 1; j <= n; j++) {
+//             int a = j * x;
+
+//             if(a > k) break;
+
+//             b = j;
+//         }
+
+//         cout << b << endl;
+//     }
+
+//     return 0;
+// }
+
+// another method using min 
+#include<iostream>
 using namespace std;
-
-int main() {
-    int t, n, x, k;
-    cin >> t;
-
-    for(int i = 0; i < t; i++) {
-        cin >> n >> x >> k;
-
-        int b = 0;
-
-        for(int j = 1; j <= n; j++) {
-            int a = j * x;
-
-            if(a > k) break;
-
-            b = j;
-        }
-
-        cout << b << endl;
+int main(){
+    int t , n , x , k ;
+    cin >> t ;
+    for(int i=0;i<t;i++){
+        cin >> n >> x >> k ;
+        int a = k/x ; 
+        cout << min(n , a) << endl;
     }
-
-    return 0;
 }
+
+
+
+
+
+
+
 ```
 
 ---
