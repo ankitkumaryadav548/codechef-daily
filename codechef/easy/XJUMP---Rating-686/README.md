@@ -57,7 +57,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T13:14:49.841Z  
+**Submitted:** 2026-11-30T13:15:34.369Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -69,7 +69,7 @@ int main() {
     cin >> t ;
     for(int i=0;i<t;i++){
         cin >> x >> y ;
-        if(x>y){
+        if(x>=y){
             int a = x/y + x%y ; 
             cout << a << endl;
         } 
