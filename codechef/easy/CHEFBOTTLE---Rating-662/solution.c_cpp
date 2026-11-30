@@ -1,0 +1,46 @@
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main() {
+// 	// your code goes here
+//     int t , n , x , k ;
+//     cin >> t ;
+//     for(int i=0;i<t;i++){
+//         cin >> n >> x >> k ;
+//         int a  , b ;  
+//         for(int j=1;j<=n;j++){
+//             a = j*x ;
+//             b = j ;
+//             if(k<=a) break ;
+//         }
+//         cout << b << endl;
+        
+//     }
+// }
+
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t, n, x, k;
+    cin >> t;
+
+    for(int i = 0; i < t; i++) {
+        cin >> n >> x >> k;
+
+        int b = 0;
+
+        for(int j = 1; j <= n; j++) {
+            int a = j * x;
+
+            if(a > k) break;
+
+            b = j;
+        }
+
+        cout << b << endl;
+    }
+
+    return 0;
+}
