@@ -45,7 +45,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T11:23:03.677Z  
+**Submitted:** 2026-11-30T11:23:49.970Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -57,7 +57,8 @@ int main() {
 	cin >> t ;
 	for(int i=0;i<t;i++){
 	    cin >> n ;
-	    cout << int(sqrt(n)) << endl;
+	    int a = sqrt(n);
+	    cout << a << endl;
 	}
 
 }
