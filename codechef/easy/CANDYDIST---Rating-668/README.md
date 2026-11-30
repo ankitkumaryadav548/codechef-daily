@@ -56,7 +56,7 @@ No
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T11:08:19.834Z  
+**Submitted:** 2026-11-30T11:14:58.159Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -70,12 +70,10 @@ int main() {
 	for(int i=0;i<t;i++){
 	    cin >> n >> m ;
 	    int a = n/m ;
-	    if(a%2 == 0) {
-	        if(n-a==0||m-a==0) cout << "Yes";
-	        else cout << "No" ;
-	    }
+	    if(a%2 == 0 && n%m==0)  cout << "Yes";
 	    else cout << "No";
 	    cout << endl;
+	  
 	}
 
 }
