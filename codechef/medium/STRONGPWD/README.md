@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:32:10.074Z  
+**Submitted:** 2026-12-02T15:29:53.327Z  
 
 ```c_cpp
 // #include <bits/stdc++.h>
@@ -112,7 +112,7 @@ int main() {
         cin >> n >> s;
 
         int count = 1;
-        char p = '#';
+        char p = 'p';
         int countP = 0;
 
         for(int j = 0; j < n - 1; j++) {
@@ -121,7 +121,7 @@ int main() {
                 count++;
 
                 if(count == 3) {
-                    s[j+1] = '#';
+                    s[j+1] = p;
                     countP++;
                     count = 1;
                 }
