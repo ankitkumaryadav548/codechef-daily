@@ -12,12 +12,13 @@ int main() {
 	    char p = 'p';
 	    int countP = 0 ;
 	    for(int j=0;j<n;j++){
-	        if(s[i] == s[i+1])
+	        if(s[i] == s[i+1]){
 	        count = count +1;
 	        if(count == 3){
 	            s[i] == p ; 
 	            countP = countP+1 ; 
 	            count = 0 ;
+	        }
 	        }
 	    }
 	    cout << countP ; 
