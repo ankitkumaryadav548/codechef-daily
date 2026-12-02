@@ -63,7 +63,7 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:45:13.721Z  
+**Submitted:** 2026-12-02T14:46:40.700Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -72,9 +72,13 @@ using namespace std;
 int main() {
 	// your code goes here
 	int t , n ;
+	//n => no. of students and lamps
 	cin >> t ;
 	for(int i=0;i<t;i++){
 	    cin >> n ; 
+	    for(int j=0;j<n;j++){
+	        int k = 
+	    }
 	    
 	}
 
