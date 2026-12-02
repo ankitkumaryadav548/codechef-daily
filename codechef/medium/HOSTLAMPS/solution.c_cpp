@@ -4,9 +4,13 @@ using namespace std;
 int main() {
 	// your code goes here
 	int t , n ;
+	//n => no. of students and lamps
 	cin >> t ;
 	for(int i=0;i<t;i++){
 	    cin >> n ; 
+	    for(int j=0;j<n;j++){
+	        int k = 
+	    }
 	    
 	}
 
