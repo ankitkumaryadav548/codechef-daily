@@ -54,7 +54,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T11:54:30.310Z  
+**Submitted:** 2026-12-02T11:58:41.386Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -70,7 +70,7 @@ int main() {
 	    int c = a/5 ; 
 	    int b = x/10 ; 
 	    
-	    if(x<10) cout << -1 << endl;
+	    if(x%5!=0) cout << -1 << endl;
 	    else if(a==0) cout << b << endl ;
 	    else if(a!=0) cout << b+c << endl ; 
 	}
