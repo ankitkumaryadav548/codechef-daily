@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:11:42.927Z  
+**Submitted:** 2026-12-02T15:19:32.336Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -82,12 +82,13 @@ int main() {
 	    char p = 'p';
 	    int countP = 0 ;
 	    for(int j=0;j<n;j++){
-	        if(s[i] == s[i+1])
+	        if(s[i] == s[i+1]){
 	        count = count +1;
 	        if(count == 3){
 	            s[i] == p ; 
 	            countP = countP+1 ; 
 	            count = 0 ;
+	        }
 	        }
 	    }
 	    cout << countP ; 
