@@ -63,7 +63,7 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:52:23.737Z  
+**Submitted:** 2026-12-02T14:52:42.732Z  
 
 ```c_cpp
 
