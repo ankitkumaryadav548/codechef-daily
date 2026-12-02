@@ -58,7 +58,7 @@ NO
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T10:46:58.352Z  
+**Submitted:** 2026-12-02T10:47:50.056Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -70,7 +70,7 @@ int main() {
 	cin >> t ;
 	for(int i=0;i<t;i++){
 	    cin >> w >> x >> y >> z ;
-	    if(w == x || w == y || w == z || w == x+y || w == y+z || w == x+z){
+	    if(w == x || w == y || w == z || w == x+y || w == y+z || w == x+z || w == x+y+z){
 	        cout << "Yes" << endl;
 	    }
 	    else cout << "No" << endl; 
