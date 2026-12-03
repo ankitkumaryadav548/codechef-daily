@@ -1,36 +1,58 @@
 
-#include <bits/stdc++.h>
-using namespace std;
+// #include <bits/stdc++.h>
+// using namespace std;
 
-int main() {
-    // your code goes here
-    int t, x, y;
-    cin >> t;
+// int main() {
+//     // your code goes here
+//     int t, x, y;
+//     cin >> t;
 
-    for(int i = 0; i < t; i++) {
-        cin >> x >> y;
+//     for(int i = 0; i < t; i++) {
+//         cin >> x >> y;
 
-        int floorX = 0, floorY = 0;
+//         int floorX = 0, floorY = 0;
 
-        for(int j = 1; j <= 10; j++) {
+//         for(int j = 1; j <= 10; j++) {
 
-            int a = 10 * (j - 1) + 1;
-            int b = 10 * j;
+//             int a = 10 * (j - 1) + 1;
+//             int b = 10 * j;
 
-            for(int k = a; k <= b; k++) {
+//             for(int k = a; k <= b; k++) {
 
-                if(k == x) {
-                    floorX = j;
-                }
+//                 if(k == x) {
+//                     floorX = j;
+//                 }
 
-                if(k == y) {
-                    floorY = j;
-                }
-            }
-        }
+//                 if(k == y) {
+//                     floorY = j;
+//                 }
+//             }
+//         }
 
-        cout << abs(floorX - floorY) << endl;
+//         cout << abs(floorX - floorY) << endl;
+//     }
+
+//     return 0;
+// }
+
+#include<iostream>
+using namespace std ; 
+int main(){
+    int t , x , y ; 
+    cin >> t ;
+    for(int i=0;i<t;i++){
+        cin >> x >> y ; 
+        int a = (x-1)/10;
+        int b = (y-1)/10;
+        cout << abs(a-b) << endl;
     }
-
-    return 0;
 }
+
+
+
+
+
+
+
+
+
