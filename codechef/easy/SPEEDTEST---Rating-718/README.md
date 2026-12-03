@@ -55,7 +55,7 @@ Alice
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T10:39:51.790Z  
+**Submitted:** 2026-12-03T10:43:26.818Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -63,7 +63,8 @@ using namespace std;
 
 int main() {
 	// your code goes here
-	int t , a , x , b , y ;
+	int t ;
+	float a , x , b , y ; 
 	cin >> t ;
 	for(int i=0;i<t;i++){
 	    cin >> a >> x >> b >> y ;
