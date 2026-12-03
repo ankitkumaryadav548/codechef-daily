@@ -57,7 +57,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T09:47:17.991Z  
+**Submitted:** 2026-12-03T09:47:49.969Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -69,11 +69,11 @@ int main() {
 	cin >> t ;
 	for(int i=0;i<t;i++){
 	    cin >> n ;
-	    int arr[n]; 
+	    int age[n]; 
 	    int count = 0 ;
 	    for(int j=0;j<n;j++){
-	        cin >>arr[j]  ; 
-	        if(arr[j]>=10 && arr[j]<=60)
+	        cin >>age[j]  ; 
+	        if(age[j]>=10 && age[j]<=60)
 	        count = count + 1 ;
 	        
 	    }
