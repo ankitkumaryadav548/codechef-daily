@@ -1,0 +1,36 @@
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    // your code goes here
+    int t, x, y;
+    cin >> t;
+
+    for(int i = 0; i < t; i++) {
+        cin >> x >> y;
+
+        int floorX = 0, floorY = 0;
+
+        for(int j = 1; j <= 10; j++) {
+
+            int a = 10 * (j - 1) + 1;
+            int b = 10 * j;
+
+            for(int k = a; k <= b; k++) {
+
+                if(k == x) {
+                    floorX = j;
+                }
+
+                if(k == y) {
+                    floorY = j;
+                }
+            }
+        }
+
+        cout << abs(floorX - floorY) << endl;
+    }
+
+    return 0;
+}
