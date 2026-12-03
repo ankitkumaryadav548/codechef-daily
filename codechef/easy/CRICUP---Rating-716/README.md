@@ -51,7 +51,7 @@ YES
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T09:52:11.839Z  
+**Submitted:** 2026-12-03T09:51:38.787Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -63,8 +63,7 @@ int main() {
 	cin >> t ; 
 	for(int i=0;i<t;i++){
 	    cin >> x >> y >> d ;
-	    if(abs(x-y)<=d) cout << "Yes" << endl;
-	    
+	    if((x-y)<=d) cout << "Yes" << endl;
 	    else cout << "No" << endl;
 	}
 
