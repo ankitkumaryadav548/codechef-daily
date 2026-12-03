@@ -58,7 +58,7 @@ FAIL
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T11:39:13.276Z  
+**Submitted:** 2026-12-03T11:46:11.271Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -66,7 +66,16 @@ using namespace std;
 
 int main() {
 	// your code goes here
-	
+	int t , n , x , p ; 
+	cin >> t ; 
+	for(int i=0;i<t;i++){
+	    cin >> n >> x >> p ; 
+	    int a = 3*x ; 
+	    int b = (n-x)*(-1);
+	    if(a-b>p) cout << "Pass";
+	    else cout << "Fail";
+	    cout << endl;
+	}
 
 }
 
