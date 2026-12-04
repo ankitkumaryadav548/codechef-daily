@@ -59,7 +59,7 @@ Note that there are other possible ways as well.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-26T18:25:46.737Z  
+**Submitted:** 2026-12-04T18:07:56.990Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
