@@ -50,7 +50,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T08:32:58.028Z  
+**Submitted:** 2026-12-05T08:34:33.180Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -62,7 +62,7 @@ int main() {
 	cin >> t ; 
 	for(int i=0;i<t;i++){
 	    cin >> n ; 
-	    cout << n*n-1
+	    cout << n*(n-1) << endl;
 	}
 
 }
