@@ -62,7 +62,7 @@ Dracula can eat his favorite meal twice.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T12:41:45.771Z  
+**Submitted:** 2026-12-05T12:41:38.786Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
