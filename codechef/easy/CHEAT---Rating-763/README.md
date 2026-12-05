@@ -62,7 +62,7 @@ Dracula can eat his favorite meal twice.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T12:38:52.713Z  
+**Submitted:** 2026-12-05T12:40:50.376Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -75,7 +75,8 @@ int main() {
 	for(int i=0;i<t;i++){
 	    cin >> n ;
 	    int a = n-1 ; 
-	    if(n<7) cout << 0 << endl;
+	    if(n<=1) cout << 0 << endl;
+	    else if(n>2 && n<7) cout << 1 << endl;
 	    else if(a%7 != 0) cout << a/7+1 << endl;
 	    else cout << a/7 << endl;
 	}
