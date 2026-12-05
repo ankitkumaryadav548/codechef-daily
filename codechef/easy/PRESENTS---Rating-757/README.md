@@ -49,7 +49,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T12:02:31.034Z  
+**Submitted:** 2026-12-05T12:03:54.957Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -61,7 +61,7 @@ int main() {
 	cin >> t ;
 	for(int i=0;i<t;i++){
 	    cin >> n ;
-	    int a = n%4 ; 
+	    int a = n/5 ; 
 	    cout << n-a << endl; 
 	}
 
