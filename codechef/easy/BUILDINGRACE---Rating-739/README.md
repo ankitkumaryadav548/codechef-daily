@@ -62,21 +62,34 @@ Chef
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T08:34:39.065Z  
+**Submitted:** 2026-12-05T08:50:00.729Z  
 
 ```c_cpp
+
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-	// your code goes here
-	int t , n ; 
-	cin >> t ; 
-	for(int i=0;i<t;i++){
-	    cin >> n ; 
-	    cout << n*(n-1) << endl;
-	}
+    int t, a, b, x, y;
+    cin >> t;
 
+    for(int i = 0; i < t; i++) {
+        cin >> a >> b >> x >> y;
+
+        float m = (float)a / x;
+        float n = (float)b / y;
+
+        if(m == n)
+            cout << "Both";
+        else if(m < n)
+            cout << "Chef";
+        else
+            cout << "Chefina";
+
+        cout << endl;
+    }
+
+    return 0;
 }
 
 ```
