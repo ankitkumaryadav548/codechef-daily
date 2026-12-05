@@ -43,7 +43,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T12:16:53.466Z  
+**Submitted:** 2026-12-05T12:15:50.588Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -52,12 +52,11 @@ using namespace std;
 
 int main() {
 	// your code goes here
-	int t ;
-	long long n ; 
+	int t , n ; 
 	cin >> t ;
 	for(int i=0;i<t;i++){
 	    cin >> n ; 
-	    long long res = 1;
+	    int res = 1;
 	    for(int j=1;j<=n;j++){
 	        res = res*j ;
 	    }
