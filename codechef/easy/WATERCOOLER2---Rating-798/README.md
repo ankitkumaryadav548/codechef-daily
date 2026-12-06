@@ -51,7 +51,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T19:27:38.218Z  
+**Submitted:** 2026-12-06T19:27:44.225Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
