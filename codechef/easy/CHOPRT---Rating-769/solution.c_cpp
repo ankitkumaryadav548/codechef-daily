@@ -1,0 +1,14 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes her
+	int r , o , c ; 
+	cin >> r >> o >> c ; 
+	int a = 20-o ; 
+	int b = a*6 ; 
+	int z = b*6 ; 
+	if(z+c > r) cout << "Yes" << endl;
+	else cout << "No" << endl;
+	
+}
