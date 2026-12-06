@@ -1,0 +1,24 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t; 
+    cin >> t;
+    while(t--) {
+        int h, x, y; 
+        cin >> h >> x >> y; 
+        
+        // Health remaining after using the special attack
+        int remaining_health = h - y;
+        
+        // Number of normal attacks needed for the remaining health (ceiling division)
+        int normal_attacks = (remaining_health + x - 1) / x;
+        
+        // Total attacks = 1 (special attack) + normal_attacks
+        int total_attacks = 1 + normal_attacks;
+        
+        cout << total_attacks << endl;
+    }
+    return 0;
+}
+
