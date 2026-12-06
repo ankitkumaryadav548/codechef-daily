@@ -51,7 +51,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T19:27:44.225Z  
+**Submitted:** 2026-12-06T19:30:55.414Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -64,6 +64,7 @@ int main() {
     for(int i=0;i<t;i++){
         cin >> x >> y ; 
         if(x>=y) cout << 0 << endl;
+        else if(x<y && y%x == 0 )cout << y/x -1 << endl;
         else cout << y/x << endl;
     }
 }
