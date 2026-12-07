@@ -60,15 +60,17 @@ NO
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T05:56:25.804Z  
+**Submitted:** 2026-12-07T05:57:24.761Z  
 
 ```c_cpp
 string solve(int N, int X, const vector<int>& A) {
     bool found = false ; 
     for(int i=0;i<N;i++){
         int z = A[i];
-        if(z == X) found = true ; 
-        return "Yes"; 
+        if(z == X){
+        found = true ; 
+        break ;
+        }
     }
     if(found == true) return "Yes";
     else return "No";
