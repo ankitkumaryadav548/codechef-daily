@@ -1,46 +1,13 @@
-
-    #include <bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-    // Fast I/O
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+	// your code goes here
+	int t , a , b ; 
+	cin >> t ;
+	for(int i=0;i<t;i++){
+	    cin >> a >> b ;
+	    
+	}
 
-    int n;
-    cin >> n;
-
-    int cumulative1 = 0;
-    int cumulative2 = 0;
-    int max_lead = 0;
-    int winner = 0;
-
-    for (int i = 0; i < n; i++) {
-        int s, t;
-        cin >> s >> t;
-
-        // Update cumulative scores
-        cumulative1 += s;
-        cumulative2 += t;
-
-        // Calculate the lead for the current round
-        if (cumulative1 > cumulative2) {
-            int current_lead = cumulative1 - cumulative2;
-            if (current_lead > max_lead) {
-                max_lead = current_lead;
-                winner = 1;
-            }
-        } else {
-            int current_lead = cumulative2 - cumulative1;
-            if (current_lead > max_lead) {
-                max_lead = current_lead;
-                winner = 2;
-            }
-        }
-    }
-
-    // Output the winner and the maximum lead
-    cout << winner << " " << max_lead << "\n";
-
-    return 0;
 }
