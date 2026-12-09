@@ -53,7 +53,7 @@ Tie
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T13:48:19.164Z  
+**Submitted:** 2026-12-09T12:55:38.146Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
