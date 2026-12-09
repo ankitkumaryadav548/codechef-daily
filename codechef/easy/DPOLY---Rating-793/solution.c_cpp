@@ -9,7 +9,7 @@ int main() {
 	    cin >> n ;
 	    int arr[n];
 	    int count = 0;
-	    for(int j){
+	    for(int j = n-1 ;j >=0 ;j--){
 	        cin >> arr[j];
 	       // if(arr[j] != 0)
 	        count ++ ; 
