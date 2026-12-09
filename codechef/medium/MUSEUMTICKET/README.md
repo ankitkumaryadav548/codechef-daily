@@ -54,7 +54,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:04:36.400Z  
+**Submitted:** 2026-12-09T14:59:28.658Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -67,11 +67,9 @@ int main() {
 	for(int i=0;i<t;i++){
 	    cin >> n;
 	    int arr[n] ; 
-	    int minPrice = INT_MAX ; 
-	    int ans = 0 ;
 	    for(int j=0;j<n;j++){
-	        cin >> arr[j] ;
-	        if(arr[j]>minPrice) minPrice = arr[j] ; 
+	        cin >> arr[j] ; 
+	        
 	    }
 	}
 
