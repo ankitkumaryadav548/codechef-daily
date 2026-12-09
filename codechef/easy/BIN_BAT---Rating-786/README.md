@@ -62,7 +62,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T06:06:57.639Z  
+**Submitted:** 2026-12-09T06:06:05.846Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -79,7 +79,6 @@ int main() {
 	    cout << y << endl;
 	   //for(int j=0;j<n;j++){
 	   //    int p = n[j] ;
-	   //    int q  = p/q ; 
 	       
 	   //}
 	   
