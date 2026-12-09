@@ -66,7 +66,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:13:58.411Z  
+**Submitted:** 2026-12-09T14:15:13.183Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -80,7 +80,7 @@ int main() {
 	    cin >> n ;
 	    int arr[n];
 	    int count = 0;
-	    for(int j=0;j<n;j++){
+	    for(int j){
 	        cin >> arr[j];
 	       // if(arr[j] != 0)
 	        count ++ ; 
