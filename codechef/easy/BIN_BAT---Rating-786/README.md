@@ -62,27 +62,52 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T06:06:05.846Z  
+**Submitted:** 2026-12-09T06:11:25.362Z  
 
 ```c_cpp
+// #include <bits/stdc++.h>
+// using namespace std;
+// //M1
+// int main() {
+// 	// your code goes here
+// 	int t , n , a , b ; 
+// 	cin >> t ;
+// 	for(int i=0;i<t;i++){
+// 	    cin >> n >> a >> b ; 
+// 	    //M1
+// 	    int x = log2(n) ; 
+// 	    int y = x*a + (x-1)*b ; 
+// 	    cout << y << endl;
+	    
+	   
+// 	}
+// }
+
+//M2
+
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-	// your code goes here
-	int t , n , a , b ; 
-	cin >> t ;
-	for(int i=0;i<t;i++){
-	    cin >> n >> a >> b ; 
-	    int x = log2(n) ; 
-	    int y = x*a + (x-1)*b ; 
-	    cout << y << endl;
-	   //for(int j=0;j<n;j++){
-	   //    int p = n[j] ;
-	       
-	   //}
-	   
-	}
+    int t, n, a, b;
+    cin >> t;
+
+    for(int i = 0; i < t; i++) {
+        cin >> n >> a >> b;
+
+        int count = 0;
+
+        while(n > 1) {
+            n = n / 2;
+            count++;
+        }
+
+        int y = count * a + (count - 1) * b;
+
+        cout << y << endl;
+    }
+
+    return 0;
 }
 
 ```
