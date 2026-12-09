@@ -56,25 +56,46 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:07:13.338Z  
+**Submitted:** 2026-12-09T15:18:46.333Z  
 
 ```c_cpp
+
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
-	// your code goes here
-	int t , n ;
-	cin >> t ;
-	for(int i=0;i<t;i++){
-	    cin >> n ; 
-	    int arr[n] ; 
-	    for(int j=0;j<n;j++){
-	        cin >> arr[j] ; 
-	    }
-	}
+int main()
+{
+    int t;
+    cin >> t;
 
+    while(t--)
+    {
+        int n;
+        cin >> n;
+
+        int a[n];
+
+        for(int i = 0; i < n; i++)
+        {
+            cin >> a[i];
+        }
+
+        int minPrice = INT_MIN;
+        int ans = 0;
+
+        for(int i = 0; i < n; i++)
+        {
+            if(a[i]<a[i+1])
+            minPrice = max(minPrice, a[i+1]);
+            ans += minPrice;
+        }
+
+        cout << ans << endl;
+    }
+
+    return 0;
 }
+
 
 ```
 
