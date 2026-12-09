@@ -66,7 +66,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:13:08.172Z  
+**Submitted:** 2026-12-09T14:14:16.185Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -85,6 +85,7 @@ int main() {
 	       // if(arr[j] != 0)
 	        count ++ ; 
 	    }
+	    if()
 	    if(arr[n]==0) cout << count - 2 << endl;
 	    else cout  << count -1 << endl;
 	   // cout << count - 1 << endl;
