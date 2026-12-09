@@ -56,7 +56,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:18:50.664Z  
+**Submitted:** 2026-12-09T15:21:05.029Z  
 
 ```c_cpp
 
@@ -73,21 +73,27 @@ int main()
         int n;
         cin >> n;
 
-        int a[n];
+        vector<int> a(n);
 
         for(int i = 0; i < n; i++)
         {
             cin >> a[i];
         }
 
-        int minPrice = INT_MIN;
-        int ans = 0;
+        sort(a.begin(), a.end());
+
+        int ans = INT_MAX;
+        int sum = 0;
 
         for(int i = 0; i < n; i++)
         {
-            if(a[i]<a[i+1])
-            minPrice = max(minPrice, a[i+1]);
-            ans += minPrice;
+            sum += a[i];
+
+            int extra = 2 * (n - i - 1);
+
+            int cost = sum + (extra * a[0]);
+
+            ans = min(ans, cost);
         }
 
         cout << ans << endl;
@@ -95,7 +101,6 @@ int main()
 
     return 0;
 }
-
 
 ```
 
