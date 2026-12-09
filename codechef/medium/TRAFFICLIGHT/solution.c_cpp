@@ -1,12 +1,22 @@
+
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
-	// your code goes here
-	int g , r , t ; 
-	cin >> g >> r >> t ;
-	if(g%t == 0) cout << "RED";
-	else cout << "GREEN" ;
-	cout << endl;
+int main()
+{
+    int g, r, t;
+    cin >> g >> r >> t;
 
+    int rem = t % (g + r);
+
+    if(rem < g)
+    {
+        cout << "GREEN" << endl;
+    }
+    else
+    {
+        cout << "RED" << endl;
+    }
+
+    return 0;
 }
