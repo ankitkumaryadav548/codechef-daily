@@ -1,0 +1,41 @@
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t, n;
+    cin >> t;
+
+    for(int k = 0; k < t; k++) {
+        cin >> n;
+
+        string s;
+        cin >> s;
+
+        int count = 0;
+
+        for(int j = 0; j < n; j++) {
+
+            if(s[j] != 'a' && s[j] != 'e' &&
+               s[j] != 'i' && s[j] != 'o' &&
+               s[j] != 'u') {
+
+                count++;
+            }
+            else {
+                count = 0;
+            }
+
+            if(count >= 4)
+                break;
+        }
+
+        if(count >= 4)
+            cout << "NO" << endl;
+        else
+            cout << "YES" << endl;
+    }
+
+    return 0;
+}
+
