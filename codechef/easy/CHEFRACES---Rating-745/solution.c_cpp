@@ -1,0 +1,32 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t; 
+    cin >> t;
+    
+    while(t--) {
+        int x, y, a, b;
+        cin >> x >> y >> a >> b;
+        
+        int gold = 0;
+        
+        // Check if Chef's first race clashes with the rival
+        if (x != a && x != b) {
+            gold++;
+        }
+        
+        // Check if Chef's second race clashes with the rival
+        if (y != a && y != b) {
+            gold++;
+        }
+        
+        cout << gold << "\n";
+    }
+
+    return 0;
+}
