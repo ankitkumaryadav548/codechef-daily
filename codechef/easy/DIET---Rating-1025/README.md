@@ -56,84 +56,45 @@ NO 3
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T12:23:55.769Z  
+**Submitted:** 2026-12-11T12:02:01.297Z  
 
 ```c_cpp
-
-// #include <bits/stdc++.h>
-// using namespace std;
-
-// int main() {
-//     int t, n, k;
-//     cin >> t;
-
-//     for(int i = 0; i < t; i++) {
-//         cin >> n >> k;
-
-//         int arr[n];
-//         bool found = true;
-//         int idx = -1;
-//         int a = 0;
-
-//         for(int j = 0; j < n; j++) {
-//             cin >> arr[j];
-
-//             if(found == true) {
-//                 if(arr[j] + a >= k) {
-//                     a = arr[j] + a - k;
-//                 }
-//                 else {
-//                     found = false;
-//                     idx = j + 1;
-//                 }
-//             }
-//         }
-
-//         if(found == true)
-//             cout << "YES" << endl;
-//         else
-//             cout << "NO " << idx << endl;
-//     }
-
-//     return 0;
-// }
 
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-    int t; 
-    cin >> t; 
-    while(t--){
-        int n, k;
+    int t, n, k;
+    cin >> t;
+
+    for(int i = 0; i < t; i++) {
         cin >> n >> k;
+
         int arr[n];
+        bool found = true;
+        int idx = -1;
+        int a = 0;
+
         for(int j = 0; j < n; j++) {
             cin >> arr[j];
-        }
-        
-        bool found = true; 
-        int idx = -1; 
-        int stored_protein = 0; // To store remaining protein from previous days
-        
-        for(int j = 0; j < n; j++){
-            stored_protein += arr[j]; // Add today's purchased protein
-            
-            if(stored_protein >= k){
-                stored_protein -= k; // Consume K grams for dinner
-            } else {
-                found = false; 
-                idx = j; 
-                break; // Stop checking further days once he runs out
+
+            if(found == true) {
+                if(arr[j] + a >= k) {
+                    a = arr[j] + a - k;
+                }
+                else {
+                    found = false;
+                    idx = j + 1;
+                }
             }
         }
-        
-        if(found) {
-            cout << "YES\n";
-        } else {
-            cout << "NO " << idx + 1 << "\n"; 
-        }
+
+        if(found == true)
+            cout << "YES" << endl;
+        else
+            cout << "NO " << idx << endl;
     }
+
     return 0;
 }
 
