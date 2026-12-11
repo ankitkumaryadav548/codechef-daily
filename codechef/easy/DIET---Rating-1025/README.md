@@ -56,7 +56,7 @@ NO 3
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T11:59:20.767Z  
+**Submitted:** 2026-12-11T12:01:20.136Z  
 
 ```c_cpp
 
