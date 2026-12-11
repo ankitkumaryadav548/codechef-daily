@@ -76,7 +76,7 @@ Since a valid assignment exists, the answer is "Yes".
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T11:05:31.685Z  
+**Submitted:** 2026-12-11T11:12:17.529Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
