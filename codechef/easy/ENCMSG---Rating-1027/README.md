@@ -55,9 +55,39 @@ sxuv
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-12T07:28:36.024Z  
+**Submitted:** 2026-12-12T07:32:17.877Z  
 
 ```c_cpp
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main() {
+//     int t, n;
+//     cin >> t;
+
+//     for(int i = 0; i < t; i++) {
+//         cin >> n;
+
+//         string arr;
+//         cin >> arr;
+
+//         // Step 1: Swap pairs
+//         for(int j = 0; j < n - 1; j = j + 2) {
+//             swap(arr[j], arr[j+1]);
+//         }
+
+//         // Step 2: Encode characters
+//         for(int j = 0; j < n; j++) {
+//             arr[j] = 'z' - (arr[j] - 'a');
+//         }
+
+//         cout << arr << endl;
+//     }
+
+//     return 0;
+// }
+
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -72,14 +102,31 @@ int main() {
         string arr;
         cin >> arr;
 
+        char a[26], b[26];
+
+        // Store a to z
+        for(int j = 0; j < 26; j++) {
+            a[j] = 'a' + j;
+        }
+
+        // Store z to a
+        for(int j = 0; j < 26; j++) {
+            b[j] = 'z' - j;
+        }
+
         // Step 1: Swap pairs
         for(int j = 0; j < n - 1; j = j + 2) {
             swap(arr[j], arr[j+1]);
         }
 
-        // Step 2: Encode characters
+        // Step 2: Encode using arrays
         for(int j = 0; j < n; j++) {
-            arr[j] = 'z' - (arr[j] - 'a');
+            for(int k = 0; k < 26; k++) {
+                if(arr[j] == a[k]) {
+                    arr[j] = b[k];
+                    break;
+                }
+            }
         }
 
         cout << arr << endl;
@@ -87,7 +134,6 @@ int main() {
 
     return 0;
 }
-
 
 ```
 
